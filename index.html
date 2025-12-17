@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- USERNAME -->
+<div id="usernameScreen" class="screen active">
+  <h2>Enter Username</h2>
+  <input id="usernameInput" placeholder="Username">
+  <button id="saveUsername">Continue</button>
+</div>
+
+<!-- MENU -->
+<div id="menuScreen" class="screen">
+  <h2>Main Menu</h2>
+  <p id="onlineCount">0 online</p>
+  <button id="goGlobal">🌍 Global Chat</button>
+  <button id="goPrivate">🔒 Private Chat</button>
+  <p class="footer">Made by Azmain</p>
+</div>
+
+<!-- GLOBAL CHAT -->
+<div id="globalScreen" class="screen">
+  <button id="backFromGlobal">⬅ Back</button>
+  <h3>Global Chat</h3>
+  <div id="messages" class="chat"></div>
+  <input id="msgInput" placeholder="Type message">
+  <button id="sendBtn">Send</button>
+</div>
+
+<!-- PRIVATE MENU -->
+<div id="privateMenu" class="screen">
+  <button id="backFromPrivateMenu">⬅ Back</button>
+  <h3>Private Chat</h3>
+  <input id="searchUser" placeholder="Search username">
+  <div id="searchResults"></div>
+</div>
+
+<!-- PRIVATE CHAT -->
+<div id="privateScreen" class="screen">
+  <button id="backFromPrivateChat">⬅ Back</button>
+  <h3 id="privateTitle"></h3>
+  <div id="privateMessages" class="chat"></div>
+  <input id="privateInput" placeholder="Type message">
+  <button id="sendPrivate">Send</button>
+</div>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
